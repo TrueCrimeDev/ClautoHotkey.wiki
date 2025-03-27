@@ -11,7 +11,7 @@ Required:
 Extras:
 - Fat arrow function
 
-### The Prompt
+## The Prompt
 
 ```md
 Create an AutoHotkey v2 script for a Snippet Manager tool with the following features:
@@ -31,7 +31,7 @@ Include these specific snippets: "Greeting", "Closing", "Reminder", and "Follow-
 Make sure to follow AutoHotkey v2 best practices with proper event binding, control management, and variable scoping.
 ```
 
-### The Code
+## The Code
 
 ```cpp
 #Requires AutoHotkey v2.1-alpha.16
