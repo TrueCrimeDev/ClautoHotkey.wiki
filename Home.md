@@ -1,0 +1,1 @@
+Here I will be reviewing and storing some prompts and results from the different major LLM. Please contact me on discord or open an issue with any of question/prompt/input you have. My ultimate goal is to have an AI model trained that can help people in AHK v2 community, no matter your skill level. 
