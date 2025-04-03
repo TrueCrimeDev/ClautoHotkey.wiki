@@ -37,7 +37,7 @@ Make sure to follow AutoHotkey v2 best practices with proper event binding, cont
 
 ## The Code
 
-```cpp
+```autohotkey
 #Requires AutoHotkey v2.1-alpha.16
 #SingleInstance Force
 
