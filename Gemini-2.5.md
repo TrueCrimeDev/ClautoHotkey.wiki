@@ -1,3 +1,5 @@
+# Snippet Manager Test
+
 The new [Gemini 2.5](https://blog.google/technology/google-deepmind/gemini-model-thinking-updates-march-2025/) just one shot this snippet manager. I am a little shocked, because even the best flagship models still have some issue with this prompt and sometimes more simple prompts. I did use my standard system prompt for AHK v2 that just helps with the basics like I do with all new models. 
 
 There's a little bit of everything in this example to test the LLMs AHK v2 writing abilities. The requirements for this example use some simple patterns. I also look for anything extra that I think wasn't required but showed some level of complexity.
